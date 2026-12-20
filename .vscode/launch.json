@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/Shared/Files From d.localized/GITHUB REPO & PROJECTS/DSA-Problems-Push",
+      "program": "/Users/Shared/Files From d.localized/GITHUB REPO & PROJECTS/DSA-Problems-Push/build/Debug/outDebug"
+    }
+  ]
+}
